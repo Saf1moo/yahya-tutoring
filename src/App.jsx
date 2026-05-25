@@ -1,7 +1,7 @@
 import { useState, useCallback, useEffect } from "react";
 import { supabase } from "./supabase";
 
-const INTERNAL_EMAIL = "user@yahya-tutoring.internal";
+const INTERNAL_EMAIL = "user@yahyatutoring.com";
 const BLUE  = "#3B82F6";
 const GREEN = "#22C55E";
 const ORANGE= "#F97316";
